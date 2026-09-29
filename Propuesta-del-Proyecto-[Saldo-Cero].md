@@ -6,7 +6,7 @@
 
 ---
 
-## 👥 Integrantes del Grupo de Trabajo
+## Integrantes del Grupo de Trabajo
 
 * **Francisco Mallo**
 * **Joaquín Iván Guzmán Dubickas**
@@ -14,7 +14,7 @@
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 1. [Introducción](#1-introducción)
    1. [Objetivo](#11-objetivo)
@@ -143,17 +143,17 @@ Se utilizará **SQLite** local mediante **JDBC** para evitar dependencias de ser
 
 ### 2.4. La Historia
 
-#### 📅 Semana 1; Día 1: Viernes (Introducción)
+#### Semana 1; Día 1: Viernes (Introducción)
 El protagonista asiste al colegio y sus amigos le cuentan que fueron al casino a apostar, impulsados por streamers. Lo desafían a ir afirmando que "es poco hombre" si no lo hace. Al regresar a su casa, se entera de que su madre soltera fue despedida de su trabajo. Desesperado por ayudar económica y socialmente, acepta ir esa noche al casino con sus ahorros de \$10.000. En su primera experiencia gana casi \$1.000.000, ganándose la admiración de sus amigos y sintiendo que encontró la solución para ayudar a su madre.
 
-#### 📅 Semana 2; Día 2: Sábado (Caída)
+#### Semana 2; Día 2: Sábado (Caída)
 Entusiasmado por seguir ganando, regresa al casino por la noche. Esta vez experimenta una racha de pérdidas consecutivas que merman rápidamente su capital. Al salir en estado de shock, un prestamista le ofrece dinero en efectivo con la advertencia de que debe devolverlo la semana siguiente bajo graves consecuencias. Acepta el trato impulsado por la desesperación. Al llegar a su casa, discute con su madre por llegar tarde y es castigado.
 
-#### 📅 Semana 3; Día 3: Domingo (Saldo Cero)
+#### Semana 3; Día 3: Domingo (Saldo Cero)
 Se despierta viendo un aviso de corte de luz y una nota de su madre indicando que salió a buscar trabajo. Con la presión del prestamista, va al casino y cae en un ciclo destructivo de pérdidas. En un acto desesperado realiza un *All-In* y pierde todo su capital (\$0). Al regresar a su hogar caminando bajo la lluvia, encuentra la puerta forzada, la casa destrozada y a su madre desaparecida. Un mensaje dejado por los cobradores dicta el desenlace final:  
 > *"Perdiste tu dinero, tu casa y tu familia. La casa siempre gana."*
 
-#### 🏚️ Detalles en el escenario (Ambiente)
+#### Detalles en el escenario (Ambiente)
 * **La casa:** Heladera vieja con alimentos básicos, facturas acumuladas con avisos de vencimiento sobre la mesa, muebles desgastados y humedad en las paredes.
 * **Rol de la madre soltera:** Cansancio visible por doble turno, ausencia justificada y pequeños sacrificios cotidianos.
 
